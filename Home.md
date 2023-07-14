@@ -2,7 +2,7 @@
 
 Welcome to the wiki! In here we will collect all the documentation related to the reproducibility of the analyses.
 
-The use everything more conveniently and to leverage the project folder structure (on which the scripts rely on), it is recommended to download this repository. To do so, head to the [Repo's Homepage](https://github.com/ReLandProject/MosulDrownedLandscapes) and click on the <button style="background-color:green; color:white">Code</button> button.
+The use everything more conveniently and to leverage the project folder structure (on which the scripts rely on), it is recommended to download this repository. To do so, head to the [Repo's Homepage](https://github.com/ReLandProject/MosulDrownedLandscapes) and click on the green `Code` button.
 
 If you don't use git or if you are unfamiliar with it, select `Download ZIP`. 
 If you use git you can either copy the _https_ and _ssh_ code and use `git clone` or pasting this directly in your terminal 
@@ -15,9 +15,9 @@ git clone https://github.com/ReLandProject/MosulDrownedLandscapes.git
 
 The sidebar is already self-explanatory, but the wiki is organised as follows:
 
-- [How to use the Google Earth Engine Scripts]()
-- [How to use the R scripts]()
-- [How to use the QGIS models]()
+- [How to use the Google Earth Engine Scripts](https://github.com/ReLandProject/MosulDrownedLandscapes/wiki/Google-Earth-Engine-Scripts)
+- [How to use the R scripts](https://github.com/ReLandProject/MosulDrownedLandscapes/wiki/R-Scripts)
+- [How to use the QGIS models](https://github.com/ReLandProject/MosulDrownedLandscapes/wiki/QGIS-Models)
 
 # How to reproduce the analysis
 
